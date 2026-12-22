@@ -62,3 +62,4 @@ Set a fixed gain staging habit from day one. Leave the output trim near zero, wa
 Arturia and Pre V76 are trademarks of their respective owners. This page is an independent write-up for Windows users and is not affiliated with or endorsed by the vendor.
 
 <!-- m:0027067f0f -->
+
